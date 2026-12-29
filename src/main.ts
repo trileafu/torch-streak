@@ -1,4 +1,4 @@
-import { registerPlugin, PluginListenerHandle } from '@capacitor/core';
+import { registerPlugin, type PluginListenerHandle } from '@capacitor/core';
 
 interface SparkEvent {
   peerId: string;
