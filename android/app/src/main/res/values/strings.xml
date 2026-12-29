@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">TorchStreak</string>
+    <string name="title_activity_main">TorchStreak</string>
+    <string name="package_name">com.torchstreak.poc</string>
+    <string name="custom_url_scheme">com.torchstreak.poc</string>
+    <string name="torch_hce_desc">Torch Streak Proximity</string>
+    <string name="torch_aid_desc">Torch Streak Handshake</string>
+</resources>
